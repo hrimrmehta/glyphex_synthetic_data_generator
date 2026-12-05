@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "peak": "peak_noise_0p1_synthetic_benchmark_basic_patterns",
+    "valley": "valley_noise_0p1_synthetic_benchmark_basic_patterns",
+    "plateau": "plateau_noise_0p1_synthetic_benchmark_basic_patterns",
+    "w": "w_noise_0p1_synthetic_benchmark_basic_patterns",
+    "m": "m_noise_0p1_synthetic_benchmark_basic_patterns"
+  }
+}

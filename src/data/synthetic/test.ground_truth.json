@@ -1,0 +1,308 @@
+{
+  "signals": {
+    "length": 3000,
+    "sampling_rate": 1.0,
+    "sampling_interval_seconds": 1.0,
+    "start_time": "2026-01-01T00:00:00Z",
+    "baseline_value": 0.0,
+    "noise_sigma": 0.02,
+    "baseline_drift": 0.0
+  },
+  "ground_truth": {
+    "peak": {
+      "events": [
+        {
+          "pattern_name": "peak",
+          "start": 100,
+          "end": 140,
+          "length": 41,
+          "start_time": "2026-01-01T00:01:40.000Z",
+          "end_time": "2026-01-01T00:02:20.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "peak",
+          "start": 400,
+          "end": 420,
+          "length": 21,
+          "start_time": "2026-01-01T00:06:40.000Z",
+          "end_time": "2026-01-01T00:07:00.000Z",
+          "variant": {
+            "amplitude_scale": 0.5,
+            "value_offset": 0.0,
+            "uniform_time_scale": 0.5,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "peak",
+          "start": 600,
+          "end": 640,
+          "length": 41,
+          "start_time": "2026-01-01T00:10:00.000Z",
+          "end_time": "2026-01-01T00:10:40.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": [
+              30,
+              10
+            ],
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        }
+      ]
+    },
+    "valley": {
+      "events": [
+        {
+          "pattern_name": "valley",
+          "start": 100,
+          "end": 140,
+          "length": 41,
+          "start_time": "2026-01-01T00:01:40.000Z",
+          "end_time": "2026-01-01T00:02:20.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "valley",
+          "start": 400,
+          "end": 420,
+          "length": 21,
+          "start_time": "2026-01-01T00:06:40.000Z",
+          "end_time": "2026-01-01T00:07:00.000Z",
+          "variant": {
+            "amplitude_scale": 0.5,
+            "value_offset": 0.0,
+            "uniform_time_scale": 0.5,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "valley",
+          "start": 600,
+          "end": 640,
+          "length": 41,
+          "start_time": "2026-01-01T00:10:00.000Z",
+          "end_time": "2026-01-01T00:10:40.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": [
+              30,
+              10
+            ],
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        }
+      ]
+    },
+    "plateau": {
+      "events": [
+        {
+          "pattern_name": "plateau",
+          "start": 100,
+          "end": 160,
+          "length": 61,
+          "start_time": "2026-01-01T00:01:40.000Z",
+          "end_time": "2026-01-01T00:02:40.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "plateau",
+          "start": 400,
+          "end": 430,
+          "length": 31,
+          "start_time": "2026-01-01T00:06:40.000Z",
+          "end_time": "2026-01-01T00:07:10.000Z",
+          "variant": {
+            "amplitude_scale": 0.5,
+            "value_offset": 0.0,
+            "uniform_time_scale": 0.5,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "plateau",
+          "start": 600,
+          "end": 670,
+          "length": 71,
+          "start_time": "2026-01-01T00:10:00.000Z",
+          "end_time": "2026-01-01T00:11:10.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": [
+              30,
+              10,
+              30
+            ],
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        }
+      ]
+    },
+    "w": {
+      "events": [
+        {
+          "pattern_name": "w",
+          "start": 100,
+          "end": 180,
+          "length": 81,
+          "start_time": "2026-01-01T00:01:40.000Z",
+          "end_time": "2026-01-01T00:03:00.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "w",
+          "start": 400,
+          "end": 440,
+          "length": 41,
+          "start_time": "2026-01-01T00:06:40.000Z",
+          "end_time": "2026-01-01T00:07:20.000Z",
+          "variant": {
+            "amplitude_scale": 0.5,
+            "value_offset": 0.0,
+            "uniform_time_scale": 0.5,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "w",
+          "start": 600,
+          "end": 680,
+          "length": 81,
+          "start_time": "2026-01-01T00:10:00.000Z",
+          "end_time": "2026-01-01T00:11:20.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": [
+              30,
+              10,
+              30,
+              10
+            ],
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        }
+      ]
+    },
+    "m": {
+      "events": [
+        {
+          "pattern_name": "m",
+          "start": 100,
+          "end": 180,
+          "length": 81,
+          "start_time": "2026-01-01T00:01:40.000Z",
+          "end_time": "2026-01-01T00:03:00.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "m",
+          "start": 400,
+          "end": 440,
+          "length": 41,
+          "start_time": "2026-01-01T00:06:40.000Z",
+          "end_time": "2026-01-01T00:07:20.000Z",
+          "variant": {
+            "amplitude_scale": 0.5,
+            "value_offset": 0.0,
+            "uniform_time_scale": 0.5,
+            "lengths_override": null,
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        },
+        {
+          "pattern_name": "m",
+          "start": 600,
+          "end": 680,
+          "length": 81,
+          "start_time": "2026-01-01T00:10:00.000Z",
+          "end_time": "2026-01-01T00:11:20.000Z",
+          "variant": {
+            "amplitude_scale": 1.0,
+            "value_offset": 0.0,
+            "uniform_time_scale": 1.0,
+            "lengths_override": [
+              30,
+              10,
+              30,
+              10
+            ],
+            "value_jitter_scale": 0.0,
+            "length_jitter_scale": 0.0,
+            "anchor_endpoints": true
+          }
+        }
+      ]
+    }
+  }
+}

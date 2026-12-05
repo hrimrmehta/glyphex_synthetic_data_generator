@@ -1,0 +1,9 @@
+{
+  "seriesIds": [
+    "peak_noise_0p2_synthetic_benchmark_basic_patterns",
+    "valley_noise_0p2_synthetic_benchmark_basic_patterns",
+    "plateau_noise_0p2_synthetic_benchmark_basic_patterns",
+    "w_noise_0p2_synthetic_benchmark_basic_patterns",
+    "m_noise_0p2_synthetic_benchmark_basic_patterns"
+  ]
+}

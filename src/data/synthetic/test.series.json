@@ -1,0 +1,9 @@
+{
+  "seriesIds": [
+    "peak_test_synthetic",
+    "valley_test_synthetic",
+    "plateau_test_synthetic",
+    "w_test_synthetic",
+    "m_test_synthetic"
+  ]
+}

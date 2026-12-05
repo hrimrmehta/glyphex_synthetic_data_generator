@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "peak": "peak_test_synthetic",
+    "valley": "valley_test_synthetic",
+    "plateau": "plateau_test_synthetic",
+    "w": "w_test_synthetic",
+    "m": "m_test_synthetic"
+  }
+}
